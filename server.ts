@@ -102,7 +102,7 @@ const CACHE_DURATION_MS = 10 * 60 * 1000; // 10 minutes
 // ============================================================================
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // Enable CORS for API requests
 app.use((req, res, next) => {
